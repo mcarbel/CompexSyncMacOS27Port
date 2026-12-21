@@ -1,0 +1,23 @@
+Executable=/Volumes/CompexSync/CompexSync.app/Contents/MacOS/CompexSync
+Identifier=ch.netswipe.CompexSync
+Format=app bundle with Mach-O thin (x86_64)
+CodeDirectory v=20200 size=1226 flags=0x0(none) hashes=52+5 location=embedded
+Hash type=sha1 size=20
+CandidateCDHash sha1=85a20654e7cf01f3554bbe7b956977416c8077a2
+CandidateCDHashFull sha1=85a20654e7cf01f3554bbe7b956977416c8077a2
+Hash choices=sha1
+CMSDigest=524bbd350498d7efedad3e070f59b7105c27eeda0fcf8beac6f5daff0e137df6
+CMSDigestType=2
+CDHash=85a20654e7cf01f3554bbe7b956977416c8077a2
+Signature size=8562
+Authority=Developer ID Application: NetSwiPE Sàrl (3U84SWXGC5)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=26 Oct 2015 at 06:46:36
+Info.plist entries=25
+TeamIdentifier=3U84SWXGC5
+Sealed Resources version=2 rules=12 files=53
+Internal requirements count=1 size=216
+Total signatures=1
+Chosen signature=1
+[Dict]

@@ -1,0 +1,715 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		07E95EF3FC8306A3A2635EFA /* CpxRSDriver.m in Sources */ = {isa = PBXBuildFile; fileRef = BC1102A024E2546D46B7645A /* CpxRSDriver.m */; };
+		0D1F60CC4E0AEA6DA9365D59 /* CpxPreferences.m in Sources */ = {isa = PBXBuildFile; fileRef = 023093CF6DF398B91869367A /* CpxPreferences.m */; };
+		0FD5A40287ED618EE73F4C55 /* SettingsWindowController.m in Sources */ = {isa = PBXBuildFile; fileRef = C2C97BC9C015A3ACF7D5B699 /* SettingsWindowController.m */; };
+		15B358D5629B59747F10FA75 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 90FD5ADA4E8310E11F890F15 /* InfoPlist.strings */; };
+		1693298B6B6751A26577D53D /* NSData+Cpx.m in Sources */ = {isa = PBXBuildFile; fileRef = D2749A6A73718A4D5DED0DAC /* NSData+Cpx.m */; };
+		18834BEF066B5D03EABBB96D /* Guid.m in Sources */ = {isa = PBXBuildFile; fileRef = AE1F7FC1CB2C17030822DD60 /* Guid.m */; };
+		1BE28CE44BDA7B201858B892 /* NSWindow+Cpx.m in Sources */ = {isa = PBXBuildFile; fileRef = 5A4D73D7A1BE6A68ADAE4031 /* NSWindow+Cpx.m */; };
+		1D3FA4E520702ADC24D16C5C /* LocalPairingStore.m in Sources */ = {isa = PBXBuildFile; fileRef = C400EBA4CDAA561E2796B52C /* LocalPairingStore.m */; };
+		20CE0C899B40D6ED8BA57B31 /* CpxFullIdentity.m in Sources */ = {isa = PBXBuildFile; fileRef = BFB280AED4C27B5B67D9281F /* CpxFullIdentity.m */; };
+		235E5ADAA130FBB43E5A174E /* closeicon.png in Resources */ = {isa = PBXBuildFile; fileRef = 2927C77493831F823E2AD6BE /* closeicon.png */; };
+		260ED78ADA9F61CBEED1738A /* UserCredentials.m in Sources */ = {isa = PBXBuildFile; fileRef = 4C95A0B0641CA7FDFD3A4C44 /* UserCredentials.m */; };
+		2D27F6B04D7CC1C696A49A1D /* Sync1-01.png in Resources */ = {isa = PBXBuildFile; fileRef = 9193934931583A59D87B5949 /* Sync1-01.png */; };
+		2F6AA716E3CCC3C1B63DB2C7 /* Incompatible-01.png in Resources */ = {isa = PBXBuildFile; fileRef = 9E5E5DFC6EBC38FC2831690B /* Incompatible-01.png */; };
+		47FC65B3EFE951CD2A7C4EFA /* CpxLogger.m in Sources */ = {isa = PBXBuildFile; fileRef = 0F423FDC4F2D54BB9A0C05E1 /* CpxLogger.m */; };
+		47FF0CCE5933D6903F008FF8 /* Dialogs.strings in Resources */ = {isa = PBXBuildFile; fileRef = BD8803DDE98FCDC855312D96 /* Dialogs.strings */; };
+		4F5857EA7B2A299B754992C3 /* Controls.strings in Resources */ = {isa = PBXBuildFile; fileRef = 52A1135CC1575286D753B1CF /* Controls.strings */; };
+		5148BA666E5A79A46E10D1F8 /* MainMenu.nib in Resources */ = {isa = PBXBuildFile; fileRef = 63E64592888814807D3A8E74 /* MainMenu.nib */; };
+		517CF978BEF612C40BA4C217 /* closeiconr2.png in Resources */ = {isa = PBXBuildFile; fileRef = 0C9C4A566BEB2C3BDD50A5A2 /* closeiconr2.png */; };
+		566D9439E8F8F506BE760A3B /* closeiconh.png in Resources */ = {isa = PBXBuildFile; fileRef = BC7C7CA941474397BF25DBEC /* closeiconh.png */; };
+		6101BBDA41893C28593024EF /* Sync2-01.png in Resources */ = {isa = PBXBuildFile; fileRef = 657D290CECADF671149EF9F2 /* Sync2-01.png */; };
+		645C94DAE9B8676AA79481CA /* Cryptography.m in Sources */ = {isa = PBXBuildFile; fileRef = 3BFB724BD49BD387514B2DE5 /* Cryptography.m */; };
+		680EA5D865D274E54195CA64 /* CpxFrame.m in Sources */ = {isa = PBXBuildFile; fileRef = FCADF1D32217FC31B7B00986 /* CpxFrame.m */; };
+		79C8DAAAF417875F9343AEA6 /* AboutWindowController.m in Sources */ = {isa = PBXBuildFile; fileRef = 400E0C8E844DC19BEF8A8BC1 /* AboutWindowController.m */; };
+		7BF226388EA504FFD4B94EDF /* NSBundle+Cpx.m in Sources */ = {isa = PBXBuildFile; fileRef = B6B66FDAB035D4D9646E8361 /* NSBundle+Cpx.m */; };
+		8CB9A9FE5E1EFA00A03C4E94 /* CpxSyncDevices.m in Sources */ = {isa = PBXBuildFile; fileRef = 65B7423F80944A193D747D95 /* CpxSyncDevices.m */; };
+		933B1E05E2A91D6391EE49E6 /* CpxLanguage.m in Sources */ = {isa = PBXBuildFile; fileRef = B16F9509D8A2CEC7747A844E /* CpxLanguage.m */; };
+		9844F7AE621954081FFCA6F3 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = C5758C87CCA53BCCB482AF41 /* main.m */; };
+		9E04FCE3044B3B291CC55C76 /* SettingsWindow.nib in Resources */ = {isa = PBXBuildFile; fileRef = 90F41902C69050478115BA12 /* SettingsWindow.nib */; };
+		A7433D336CC808736DBF9D28 /* SyncData.m in Sources */ = {isa = PBXBuildFile; fileRef = E1D58735DA3255DD8AB6E3C2 /* SyncData.m */; };
+		AB4CF9CB8514D1DE59FF0631 /* LoginWindow.nib in Resources */ = {isa = PBXBuildFile; fileRef = A1B40025D1A8B4ED92CB5B73 /* LoginWindow.nib */; };
+		AED2F19F6C5D0C86688938A2 /* Warning-01.png in Resources */ = {isa = PBXBuildFile; fileRef = 2FF5C8B3F8DD5B36C6FD253A /* Warning-01.png */; };
+		B0B84DF2D89058C3D82554E7 /* ServiceSyncClient.m in Sources */ = {isa = PBXBuildFile; fileRef = 84BBF917415DCA3FC34EE6AB /* ServiceSyncClient.m */; };
+		B5D938E212DA91C74BAD27E6 /* closeiconr.png in Resources */ = {isa = PBXBuildFile; fileRef = 4002FB667703C3C92561DAB0 /* closeiconr.png */; };
+		BA4B31F30087DCCABD031583 /* CpxRSFunctions.m in Sources */ = {isa = PBXBuildFile; fileRef = 04C8B5860DDE2B7DAB5018E1 /* CpxRSFunctions.m */; };
+		C1F2C4D88F2FAFF857076905 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = 6DEEAC04F163EC73FE1F794B /* AppIcon.icns */; };
+		C250CB9A87398F86276D1B01 /* CpxRSUnit.m in Sources */ = {isa = PBXBuildFile; fileRef = ACDF8A4DE3C398EBE9978B23 /* CpxRSUnit.m */; };
+		C89690E35200920ABBB91862 /* Connected-01.png in Resources */ = {isa = PBXBuildFile; fileRef = 62E82D83D113F0122CA6E92A /* Connected-01.png */; };
+		CEDF48674DA10D2C0D083167 /* CpxSyncDevice.m in Sources */ = {isa = PBXBuildFile; fileRef = 2BEE5D18B55003729EF37390 /* CpxSyncDevice.m */; };
+		DBF4A1E2BEF1363E292C6D6C /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = B9602F378A566BDEFB8D3CE8 /* AppDelegate.m */; };
+		DF3CDB9C4535FBBA534A72B2 /* LoginWindowController.m in Sources */ = {isa = PBXBuildFile; fileRef = B22D5C7A4B492446BF378DA2 /* LoginWindowController.m */; };
+		E06762A916C975FDCC4C8447 /* icon1024_v.png in Resources */ = {isa = PBXBuildFile; fileRef = 6D415059C2EF4C2ED6980181 /* icon1024_v.png */; };
+		F03D21AD6C0F30AE002DA50C /* Question-01.png in Resources */ = {isa = PBXBuildFile; fileRef = 7AB605161880B20E1F73748B /* Question-01.png */; };
+		F2F98CA4FAAAC2ADEF8300DA /* Disconnected-01.png in Resources */ = {isa = PBXBuildFile; fileRef = 49E5675AEA951F9B9C060ACB /* Disconnected-01.png */; };
+		F90D68739234C3316811D1A4 /* COMPEX-logo.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F6BB97D728D8F20356E59143 /* COMPEX-logo.jpg */; };
+		F99B862AD67CB44F09515ACE /* CpxLiveRecord.m in Sources */ = {isa = PBXBuildFile; fileRef = 276C359D9AA65D00CAA4EA8C /* CpxLiveRecord.m */; };
+		FAC148C18631A318A4FE25CF /* AboutWindow.nib in Resources */ = {isa = PBXBuildFile; fileRef = 308E565BEA96F4510AD182AC /* AboutWindow.nib */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0158DE5B6BCD0C4B1067A858 /* de */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = de; path = de.lproj/SettingsWindow.nib; sourceTree = "<group>"; };
+		023093CF6DF398B91869367A /* CpxPreferences.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CpxPreferences.m; sourceTree = "<group>"; };
+		04C8B5860DDE2B7DAB5018E1 /* CpxRSFunctions.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CpxRSFunctions.m; sourceTree = "<group>"; };
+		0C9C4A566BEB2C3BDD50A5A2 /* closeiconr2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = closeiconr2.png; sourceTree = "<group>"; };
+		0F423FDC4F2D54BB9A0C05E1 /* CpxLogger.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CpxLogger.m; sourceTree = "<group>"; };
+		16F24D004B1E6C7B4AF49B0B /* de */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = de; path = de.lproj/LoginWindow.nib; sourceTree = "<group>"; };
+		1EE27531C6DB05B17A93360C /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = it.lproj/Controls.strings; sourceTree = "<group>"; };
+		200CD66CA705E6714825180C /* NSWindow+Cpx.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "NSWindow+Cpx.h"; sourceTree = "<group>"; };
+		21305C0541CFDA21C4FCF54E /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/Controls.strings; sourceTree = "<group>"; };
+		249D5C9B01DDCB0B7BF2FC17 /* it */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = it; path = it.lproj/SettingsWindow.nib; sourceTree = "<group>"; };
+		24D1AF4141774E1FB283E5CD /* it */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = it; path = it.lproj/AboutWindow.nib; sourceTree = "<group>"; };
+		276C359D9AA65D00CAA4EA8C /* CpxLiveRecord.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CpxLiveRecord.m; sourceTree = "<group>"; };
+		277316DCD6F77136AD1AD390 /* fr */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = fr; path = fr.lproj/AboutWindow.nib; sourceTree = "<group>"; };
+		2927C77493831F823E2AD6BE /* closeicon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = closeicon.png; sourceTree = "<group>"; };
+		2A719765C16828D30A80038E /* CpxRSUnit.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CpxRSUnit.h; sourceTree = "<group>"; };
+		2BEE5D18B55003729EF37390 /* CpxSyncDevice.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CpxSyncDevice.m; sourceTree = "<group>"; };
+		2D4DF70BD985EC8C402BCAA1 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		2F48D485A0727D4D06C16BD4 /* fr */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = fr; path = fr.lproj/SettingsWindow.nib; sourceTree = "<group>"; };
+		2FF5C8B3F8DD5B36C6FD253A /* Warning-01.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Warning-01.png"; sourceTree = "<group>"; };
+		305160FF08977A7D1C639295 /* en */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = en; path = en.lproj/MainMenu.nib; sourceTree = "<group>"; };
+		3756F27E372FD0617FDD531D /* NSBundle+Cpx.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "NSBundle+Cpx.h"; sourceTree = "<group>"; };
+		3BFB724BD49BD387514B2DE5 /* Cryptography.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Cryptography.m; sourceTree = "<group>"; };
+		3D30174CE07C34562266269A /* CpxSyncDevices.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CpxSyncDevices.h; sourceTree = "<group>"; };
+		3D6B1EFA4236A8EBA7D190CA /* es */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = es; path = es.lproj/SettingsWindow.nib; sourceTree = "<group>"; };
+		3FF8F00E55B394A8057C6D23 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		4002FB667703C3C92561DAB0 /* closeiconr.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = closeiconr.png; sourceTree = "<group>"; };
+		400E0C8E844DC19BEF8A8BC1 /* AboutWindowController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AboutWindowController.m; sourceTree = "<group>"; };
+		40785F4F67B5D1C3358E05AA /* CpxLiveRecord.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CpxLiveRecord.h; sourceTree = "<group>"; };
+		41FF61A497049BBF3F0A90CB /* AboutWindowController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AboutWindowController.h; sourceTree = "<group>"; };
+		46FF3352DE95D5C5E6105FB6 /* Cryptography.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Cryptography.h; sourceTree = "<group>"; };
+		49E5675AEA951F9B9C060ACB /* Disconnected-01.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Disconnected-01.png"; sourceTree = "<group>"; };
+		4A745D6B2437C7A412B9046A /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/Dialogs.strings; sourceTree = "<group>"; };
+		4C89995DDC6F6357050E2DE0 /* SyncData.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SyncData.h; sourceTree = "<group>"; };
+		4C95A0B0641CA7FDFD3A4C44 /* UserCredentials.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = UserCredentials.m; sourceTree = "<group>"; };
+		4E6F1063AF19844CCB4C4DFF /* en */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = en; path = en.lproj/LoginWindow.nib; sourceTree = "<group>"; };
+		5690EC81773A0ADA49D35124 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/Controls.strings; sourceTree = "<group>"; };
+		57AC7C1F3E761F7330832C7D /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Dialogs.strings; sourceTree = "<group>"; };
+		5A4D73D7A1BE6A68ADAE4031 /* NSWindow+Cpx.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "NSWindow+Cpx.m"; sourceTree = "<group>"; };
+		5D2D4A921C6C2F39466E569C /* ServiceSyncClient.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ServiceSyncClient.h; sourceTree = "<group>"; };
+		605B44AB02719E32AE8ECDF8 /* fr */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = fr; path = fr.lproj/LoginWindow.nib; sourceTree = "<group>"; };
+		62491A0C620D566B9451B89D /* en */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = en; path = en.lproj/AboutWindow.nib; sourceTree = "<group>"; };
+		62E82D83D113F0122CA6E92A /* Connected-01.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Connected-01.png"; sourceTree = "<group>"; };
+		63D6E9E53E0634BC0EA97CB2 /* it */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = it; path = it.lproj/LoginWindow.nib; sourceTree = "<group>"; };
+		63F8EFCC3B8849866EF4B235 /* es */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = es; path = es.lproj/AboutWindow.nib; sourceTree = "<group>"; };
+		647B770B31AC4F5AC39EED79 /* CpxRSDriver.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CpxRSDriver.h; sourceTree = "<group>"; };
+		657D290CECADF671149EF9F2 /* Sync2-01.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Sync2-01.png"; sourceTree = "<group>"; };
+		65B7423F80944A193D747D95 /* CpxSyncDevices.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CpxSyncDevices.m; sourceTree = "<group>"; };
+		6740F2DA78D18CCB8F6DEAD7 /* de */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = de; path = de.lproj/AboutWindow.nib; sourceTree = "<group>"; };
+		67EC03FEB3FFA0AA72300C2A /* LoginWindowController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LoginWindowController.h; sourceTree = "<group>"; };
+		6D415059C2EF4C2ED6980181 /* icon1024_v.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon1024_v.png; sourceTree = "<group>"; };
+		6DEEAC04F163EC73FE1F794B /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AppIcon.icns; sourceTree = "<group>"; };
+		6E561DD729F69C0BAB8D711C /* SettingsWindowController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SettingsWindowController.h; sourceTree = "<group>"; };
+		6EF846880B9111F87EB8EC02 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		705BEE5F8F7F54325EBCDBEF /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		776FC804EC8449C6DA2BEE58 /* en */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = en; path = en.lproj/SettingsWindow.nib; sourceTree = "<group>"; };
+		7AB605161880B20E1F73748B /* Question-01.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Question-01.png"; sourceTree = "<group>"; };
+		7B7373A19C505A4C5B8FC72F /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/Dialogs.strings; sourceTree = "<group>"; };
+		7C676841A1BC0453A31D4F46 /* CpxFrame.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CpxFrame.h; sourceTree = "<group>"; };
+		7E49A2BBBA88A5BABEC70113 /* de */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = de; path = de.lproj/MainMenu.nib; sourceTree = "<group>"; };
+		7F51FA40678CA6C813434423 /* UserCredentials.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UserCredentials.h; sourceTree = "<group>"; };
+		84BBF917415DCA3FC34EE6AB /* ServiceSyncClient.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ServiceSyncClient.m; sourceTree = "<group>"; };
+		893637756009922275BA9B03 /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = it.lproj/Dialogs.strings; sourceTree = "<group>"; };
+		89ACCBBA955CFFFCF72C129C /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Dialogs.strings; sourceTree = "<group>"; };
+		8AB63974FE08EC2A6E428CC0 /* fr */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = fr; path = fr.lproj/MainMenu.nib; sourceTree = "<group>"; };
+		8E9DA8B9C6AFC984D8FF799E /* LocalPairingStore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LocalPairingStore.h; sourceTree = "<group>"; };
+		9193934931583A59D87B5949 /* Sync1-01.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Sync1-01.png"; sourceTree = "<group>"; };
+		9363668C83E065F3F9CC6B22 /* NSData+Cpx.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "NSData+Cpx.h"; sourceTree = "<group>"; };
+		96BC0D987B72D0E9954A9A33 /* CpxLanguage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CpxLanguage.h; sourceTree = "<group>"; };
+		9E5E5DFC6EBC38FC2831690B /* Incompatible-01.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Incompatible-01.png"; sourceTree = "<group>"; };
+		A8B0C2B55973E0B2E7C5ED87 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Controls.strings; sourceTree = "<group>"; };
+		AB00D4D3267DEFF3AB3AF80B /* it */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = it; path = it.lproj/MainMenu.nib; sourceTree = "<group>"; };
+		ACDF8A4DE3C398EBE9978B23 /* CpxRSUnit.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CpxRSUnit.m; sourceTree = "<group>"; };
+		AE1F7FC1CB2C17030822DD60 /* Guid.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Guid.m; sourceTree = "<group>"; };
+		B16F9509D8A2CEC7747A844E /* CpxLanguage.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CpxLanguage.m; sourceTree = "<group>"; };
+		B22D5C7A4B492446BF378DA2 /* LoginWindowController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LoginWindowController.m; sourceTree = "<group>"; };
+		B33D9FE10218B2A9ED44F7F7 /* CpxLogger.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CpxLogger.h; sourceTree = "<group>"; };
+		B6B66FDAB035D4D9646E8361 /* NSBundle+Cpx.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "NSBundle+Cpx.m"; sourceTree = "<group>"; };
+		B815E47D671CFA6493B5B600 /* CpxFullIdentity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CpxFullIdentity.h; sourceTree = "<group>"; };
+		B9602F378A566BDEFB8D3CE8 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		BC1102A024E2546D46B7645A /* CpxRSDriver.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CpxRSDriver.m; sourceTree = "<group>"; };
+		BC7C7CA941474397BF25DBEC /* closeiconh.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = closeiconh.png; sourceTree = "<group>"; };
+		BFB280AED4C27B5B67D9281F /* CpxFullIdentity.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CpxFullIdentity.m; sourceTree = "<group>"; };
+		C2C97BC9C015A3ACF7D5B699 /* SettingsWindowController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SettingsWindowController.m; sourceTree = "<group>"; };
+		C400EBA4CDAA561E2796B52C /* LocalPairingStore.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LocalPairingStore.m; sourceTree = "<group>"; };
+		C5758C87CCA53BCCB482AF41 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		C586E444F8DBE36ADB60B50F /* CpxSyncDevice.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CpxSyncDevice.h; sourceTree = "<group>"; };
+		C721CA4F5CB3BBC020EEFACF /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		CE0DA15478B40D53E16527D5 /* CompexSync.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CompexSync.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D2749A6A73718A4D5DED0DAC /* NSData+Cpx.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "NSData+Cpx.m"; sourceTree = "<group>"; };
+		DF7F109D156B3DE461A4AB04 /* CpxPreferences.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CpxPreferences.h; sourceTree = "<group>"; };
+		E1D58735DA3255DD8AB6E3C2 /* SyncData.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SyncData.m; sourceTree = "<group>"; };
+		E302BD7F41AFB43B0129F958 /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = it.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		E93CF0C6D38BB3AFA182FD86 /* CpxRSFunctions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CpxRSFunctions.h; sourceTree = "<group>"; };
+		ED48602F45FC98C36B1871AD /* Guid.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Guid.h; sourceTree = "<group>"; };
+		EE6C812B95556E7C41880A96 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Controls.strings; sourceTree = "<group>"; };
+		F6BB97D728D8F20356E59143 /* COMPEX-logo.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "COMPEX-logo.jpg"; sourceTree = "<group>"; };
+		F7ED189EEC0342CF4278D865 /* es */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = es; path = es.lproj/LoginWindow.nib; sourceTree = "<group>"; };
+		F7F577F74E51F00E7372EF1D /* es */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = es; path = es.lproj/MainMenu.nib; sourceTree = "<group>"; };
+		FCADF1D32217FC31B7B00986 /* CpxFrame.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CpxFrame.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		4992437EC1A9CF1ADEA3C83D /* Device */ = {
+			isa = PBXGroup;
+			children = (
+				C586E444F8DBE36ADB60B50F /* CpxSyncDevice.h */,
+				2BEE5D18B55003729EF37390 /* CpxSyncDevice.m */,
+				3D30174CE07C34562266269A /* CpxSyncDevices.h */,
+				65B7423F80944A193D747D95 /* CpxSyncDevices.m */,
+				8E9DA8B9C6AFC984D8FF799E /* LocalPairingStore.h */,
+				C400EBA4CDAA561E2796B52C /* LocalPairingStore.m */,
+			);
+			path = Device;
+			sourceTree = "<group>";
+		};
+		4EE071A337677020AA9F9963 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				41FF61A497049BBF3F0A90CB /* AboutWindowController.h */,
+				400E0C8E844DC19BEF8A8BC1 /* AboutWindowController.m */,
+				6EF846880B9111F87EB8EC02 /* AppDelegate.h */,
+				B9602F378A566BDEFB8D3CE8 /* AppDelegate.m */,
+				67EC03FEB3FFA0AA72300C2A /* LoginWindowController.h */,
+				B22D5C7A4B492446BF378DA2 /* LoginWindowController.m */,
+				200CD66CA705E6714825180C /* NSWindow+Cpx.h */,
+				5A4D73D7A1BE6A68ADAE4031 /* NSWindow+Cpx.m */,
+				6E561DD729F69C0BAB8D711C /* SettingsWindowController.h */,
+				C2C97BC9C015A3ACF7D5B699 /* SettingsWindowController.m */,
+				7F51FA40678CA6C813434423 /* UserCredentials.h */,
+				4C95A0B0641CA7FDFD3A4C44 /* UserCredentials.m */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		8BC2BE6AD5A9A325427DFEE5 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				C5758C87CCA53BCCB482AF41 /* main.m */,
+				CFF4C915AC3C51229C58F124 /* Cloud */,
+				4992437EC1A9CF1ADEA3C83D /* Device */,
+				EE6AF156FEEE67AAB1253A3E /* Protocol */,
+				9A2B6DDB9C0D54856376E83A /* Support */,
+				4EE071A337677020AA9F9963 /* UI */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		9A2B6DDB9C0D54856376E83A /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				B815E47D671CFA6493B5B600 /* CpxFullIdentity.h */,
+				BFB280AED4C27B5B67D9281F /* CpxFullIdentity.m */,
+				96BC0D987B72D0E9954A9A33 /* CpxLanguage.h */,
+				B16F9509D8A2CEC7747A844E /* CpxLanguage.m */,
+				B33D9FE10218B2A9ED44F7F7 /* CpxLogger.h */,
+				0F423FDC4F2D54BB9A0C05E1 /* CpxLogger.m */,
+				DF7F109D156B3DE461A4AB04 /* CpxPreferences.h */,
+				023093CF6DF398B91869367A /* CpxPreferences.m */,
+				46FF3352DE95D5C5E6105FB6 /* Cryptography.h */,
+				3BFB724BD49BD387514B2DE5 /* Cryptography.m */,
+				ED48602F45FC98C36B1871AD /* Guid.h */,
+				AE1F7FC1CB2C17030822DD60 /* Guid.m */,
+				3756F27E372FD0617FDD531D /* NSBundle+Cpx.h */,
+				B6B66FDAB035D4D9646E8361 /* NSBundle+Cpx.m */,
+				9363668C83E065F3F9CC6B22 /* NSData+Cpx.h */,
+				D2749A6A73718A4D5DED0DAC /* NSData+Cpx.m */,
+				4C89995DDC6F6357050E2DE0 /* SyncData.h */,
+				E1D58735DA3255DD8AB6E3C2 /* SyncData.m */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		9EEFF166E754A4247F7B1B7F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CE0DA15478B40D53E16527D5 /* CompexSync.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA615271CC999DBADF1381D3 = {
+			isa = PBXGroup;
+			children = (
+				D62FD2F328DBBE943E88D34E /* Resources */,
+				8BC2BE6AD5A9A325427DFEE5 /* Sources */,
+				9EEFF166E754A4247F7B1B7F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CFF4C915AC3C51229C58F124 /* Cloud */ = {
+			isa = PBXGroup;
+			children = (
+				5D2D4A921C6C2F39466E569C /* ServiceSyncClient.h */,
+				84BBF917415DCA3FC34EE6AB /* ServiceSyncClient.m */,
+			);
+			path = Cloud;
+			sourceTree = "<group>";
+		};
+		D62FD2F328DBBE943E88D34E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				6DEEAC04F163EC73FE1F794B /* AppIcon.icns */,
+				2927C77493831F823E2AD6BE /* closeicon.png */,
+				BC7C7CA941474397BF25DBEC /* closeiconh.png */,
+				4002FB667703C3C92561DAB0 /* closeiconr.png */,
+				0C9C4A566BEB2C3BDD50A5A2 /* closeiconr2.png */,
+				F6BB97D728D8F20356E59143 /* COMPEX-logo.jpg */,
+				62E82D83D113F0122CA6E92A /* Connected-01.png */,
+				49E5675AEA951F9B9C060ACB /* Disconnected-01.png */,
+				6D415059C2EF4C2ED6980181 /* icon1024_v.png */,
+				9E5E5DFC6EBC38FC2831690B /* Incompatible-01.png */,
+				7AB605161880B20E1F73748B /* Question-01.png */,
+				9193934931583A59D87B5949 /* Sync1-01.png */,
+				657D290CECADF671149EF9F2 /* Sync2-01.png */,
+				2FF5C8B3F8DD5B36C6FD253A /* Warning-01.png */,
+				308E565BEA96F4510AD182AC /* AboutWindow.nib */,
+				52A1135CC1575286D753B1CF /* Controls.strings */,
+				BD8803DDE98FCDC855312D96 /* Dialogs.strings */,
+				90FD5ADA4E8310E11F890F15 /* InfoPlist.strings */,
+				A1B40025D1A8B4ED92CB5B73 /* LoginWindow.nib */,
+				63E64592888814807D3A8E74 /* MainMenu.nib */,
+				90F41902C69050478115BA12 /* SettingsWindow.nib */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		EE6AF156FEEE67AAB1253A3E /* Protocol */ = {
+			isa = PBXGroup;
+			children = (
+				7C676841A1BC0453A31D4F46 /* CpxFrame.h */,
+				FCADF1D32217FC31B7B00986 /* CpxFrame.m */,
+				40785F4F67B5D1C3358E05AA /* CpxLiveRecord.h */,
+				276C359D9AA65D00CAA4EA8C /* CpxLiveRecord.m */,
+				647B770B31AC4F5AC39EED79 /* CpxRSDriver.h */,
+				BC1102A024E2546D46B7645A /* CpxRSDriver.m */,
+				E93CF0C6D38BB3AFA182FD86 /* CpxRSFunctions.h */,
+				04C8B5860DDE2B7DAB5018E1 /* CpxRSFunctions.m */,
+				2A719765C16828D30A80038E /* CpxRSUnit.h */,
+				ACDF8A4DE3C398EBE9978B23 /* CpxRSUnit.m */,
+			);
+			path = Protocol;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5347153B1500C8E948AB5C73 /* CompexSync */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 70A439D05E5E8B75A86C8109 /* Build configuration list for PBXNativeTarget "CompexSync" */;
+			buildPhases = (
+				DDDC0B82734A39F5EC2984FC /* Sources */,
+				E2D971BAA2AB593E962BB320 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CompexSync;
+			packageProductDependencies = (
+			);
+			productName = CompexSync;
+			productReference = CE0DA15478B40D53E16527D5 /* CompexSync.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CFCD82698C4634CA5920BFF3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					5347153B1500C8E948AB5C73 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 4F4F188A7A9974F12DD083E5 /* Build configuration list for PBXProject "CompexSync" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				de,
+				en,
+				es,
+				fr,
+				it,
+			);
+			mainGroup = AA615271CC999DBADF1381D3;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9EEFF166E754A4247F7B1B7F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5347153B1500C8E948AB5C73 /* CompexSync */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E2D971BAA2AB593E962BB320 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAC148C18631A318A4FE25CF /* AboutWindow.nib in Resources */,
+				C1F2C4D88F2FAFF857076905 /* AppIcon.icns in Resources */,
+				F90D68739234C3316811D1A4 /* COMPEX-logo.jpg in Resources */,
+				C89690E35200920ABBB91862 /* Connected-01.png in Resources */,
+				4F5857EA7B2A299B754992C3 /* Controls.strings in Resources */,
+				47FF0CCE5933D6903F008FF8 /* Dialogs.strings in Resources */,
+				F2F98CA4FAAAC2ADEF8300DA /* Disconnected-01.png in Resources */,
+				2F6AA716E3CCC3C1B63DB2C7 /* Incompatible-01.png in Resources */,
+				15B358D5629B59747F10FA75 /* InfoPlist.strings in Resources */,
+				AB4CF9CB8514D1DE59FF0631 /* LoginWindow.nib in Resources */,
+				5148BA666E5A79A46E10D1F8 /* MainMenu.nib in Resources */,
+				F03D21AD6C0F30AE002DA50C /* Question-01.png in Resources */,
+				9E04FCE3044B3B291CC55C76 /* SettingsWindow.nib in Resources */,
+				2D27F6B04D7CC1C696A49A1D /* Sync1-01.png in Resources */,
+				6101BBDA41893C28593024EF /* Sync2-01.png in Resources */,
+				AED2F19F6C5D0C86688938A2 /* Warning-01.png in Resources */,
+				235E5ADAA130FBB43E5A174E /* closeicon.png in Resources */,
+				566D9439E8F8F506BE760A3B /* closeiconh.png in Resources */,
+				B5D938E212DA91C74BAD27E6 /* closeiconr.png in Resources */,
+				517CF978BEF612C40BA4C217 /* closeiconr2.png in Resources */,
+				E06762A916C975FDCC4C8447 /* icon1024_v.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DDDC0B82734A39F5EC2984FC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				79C8DAAAF417875F9343AEA6 /* AboutWindowController.m in Sources */,
+				DBF4A1E2BEF1363E292C6D6C /* AppDelegate.m in Sources */,
+				680EA5D865D274E54195CA64 /* CpxFrame.m in Sources */,
+				20CE0C899B40D6ED8BA57B31 /* CpxFullIdentity.m in Sources */,
+				933B1E05E2A91D6391EE49E6 /* CpxLanguage.m in Sources */,
+				F99B862AD67CB44F09515ACE /* CpxLiveRecord.m in Sources */,
+				47FC65B3EFE951CD2A7C4EFA /* CpxLogger.m in Sources */,
+				0D1F60CC4E0AEA6DA9365D59 /* CpxPreferences.m in Sources */,
+				07E95EF3FC8306A3A2635EFA /* CpxRSDriver.m in Sources */,
+				BA4B31F30087DCCABD031583 /* CpxRSFunctions.m in Sources */,
+				C250CB9A87398F86276D1B01 /* CpxRSUnit.m in Sources */,
+				CEDF48674DA10D2C0D083167 /* CpxSyncDevice.m in Sources */,
+				8CB9A9FE5E1EFA00A03C4E94 /* CpxSyncDevices.m in Sources */,
+				645C94DAE9B8676AA79481CA /* Cryptography.m in Sources */,
+				18834BEF066B5D03EABBB96D /* Guid.m in Sources */,
+				1D3FA4E520702ADC24D16C5C /* LocalPairingStore.m in Sources */,
+				DF3CDB9C4535FBBA534A72B2 /* LoginWindowController.m in Sources */,
+				7BF226388EA504FFD4B94EDF /* NSBundle+Cpx.m in Sources */,
+				1693298B6B6751A26577D53D /* NSData+Cpx.m in Sources */,
+				1BE28CE44BDA7B201858B892 /* NSWindow+Cpx.m in Sources */,
+				B0B84DF2D89058C3D82554E7 /* ServiceSyncClient.m in Sources */,
+				0FD5A40287ED618EE73F4C55 /* SettingsWindowController.m in Sources */,
+				A7433D336CC808736DBF9D28 /* SyncData.m in Sources */,
+				260ED78ADA9F61CBEED1738A /* UserCredentials.m in Sources */,
+				9844F7AE621954081FFCA6F3 /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		308E565BEA96F4510AD182AC /* AboutWindow.nib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				6740F2DA78D18CCB8F6DEAD7 /* de */,
+				62491A0C620D566B9451B89D /* en */,
+				63F8EFCC3B8849866EF4B235 /* es */,
+				277316DCD6F77136AD1AD390 /* fr */,
+				24D1AF4141774E1FB283E5CD /* it */,
+			);
+			name = AboutWindow.nib;
+			sourceTree = "<group>";
+		};
+		52A1135CC1575286D753B1CF /* Controls.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				21305C0541CFDA21C4FCF54E /* de */,
+				EE6C812B95556E7C41880A96 /* en */,
+				A8B0C2B55973E0B2E7C5ED87 /* es */,
+				5690EC81773A0ADA49D35124 /* fr */,
+				1EE27531C6DB05B17A93360C /* it */,
+			);
+			name = Controls.strings;
+			sourceTree = "<group>";
+		};
+		63E64592888814807D3A8E74 /* MainMenu.nib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				7E49A2BBBA88A5BABEC70113 /* de */,
+				305160FF08977A7D1C639295 /* en */,
+				F7F577F74E51F00E7372EF1D /* es */,
+				8AB63974FE08EC2A6E428CC0 /* fr */,
+				AB00D4D3267DEFF3AB3AF80B /* it */,
+			);
+			name = MainMenu.nib;
+			sourceTree = "<group>";
+		};
+		90F41902C69050478115BA12 /* SettingsWindow.nib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				0158DE5B6BCD0C4B1067A858 /* de */,
+				776FC804EC8449C6DA2BEE58 /* en */,
+				3D6B1EFA4236A8EBA7D190CA /* es */,
+				2F48D485A0727D4D06C16BD4 /* fr */,
+				249D5C9B01DDCB0B7BF2FC17 /* it */,
+			);
+			name = SettingsWindow.nib;
+			sourceTree = "<group>";
+		};
+		90FD5ADA4E8310E11F890F15 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C721CA4F5CB3BBC020EEFACF /* de */,
+				3FF8F00E55B394A8057C6D23 /* en */,
+				2D4DF70BD985EC8C402BCAA1 /* es */,
+				705BEE5F8F7F54325EBCDBEF /* fr */,
+				E302BD7F41AFB43B0129F958 /* it */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		A1B40025D1A8B4ED92CB5B73 /* LoginWindow.nib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				16F24D004B1E6C7B4AF49B0B /* de */,
+				4E6F1063AF19844CCB4C4DFF /* en */,
+				F7ED189EEC0342CF4278D865 /* es */,
+				605B44AB02719E32AE8ECDF8 /* fr */,
+				63D6E9E53E0634BC0EA97CB2 /* it */,
+			);
+			name = LoginWindow.nib;
+			sourceTree = "<group>";
+		};
+		BD8803DDE98FCDC855312D96 /* Dialogs.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				4A745D6B2437C7A412B9046A /* de */,
+				89ACCBBA955CFFFCF72C129C /* en */,
+				57AC7C1F3E761F7330832C7D /* es */,
+				7B7373A19C505A4C5B8FC72F /* fr */,
+				893637756009922275BA9B03 /* it */,
+			);
+			name = Dialogs.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		61EB3391CE7CB0FD038339EC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2.0;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = ch.netswipe.CompexSync;
+				PRODUCT_NAME = CompexSync;
+				SDKROOT = macosx;
+				SWIFT_VERSION = "";
+			};
+			name = Release;
+		};
+		6403F168BCCF9BD226827E5D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/Sources/**";
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				USER_HEADER_SEARCH_PATHS = "**";
+			};
+			name = Debug;
+		};
+		B4EEFD7432BF26C0E32B3651 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/Sources/**";
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				USER_HEADER_SEARCH_PATHS = "**";
+			};
+			name = Release;
+		};
+		F1D6A58A8BEA458133268BB2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2.0;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = ch.netswipe.CompexSync;
+				PRODUCT_NAME = CompexSync;
+				SDKROOT = macosx;
+				SWIFT_VERSION = "";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4F4F188A7A9974F12DD083E5 /* Build configuration list for PBXProject "CompexSync" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6403F168BCCF9BD226827E5D /* Debug */,
+				B4EEFD7432BF26C0E32B3651 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		70A439D05E5E8B75A86C8109 /* Build configuration list for PBXNativeTarget "CompexSync" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1D6A58A8BEA458133268BB2 /* Debug */,
+				61EB3391CE7CB0FD038339EC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CFCD82698C4634CA5920BFF3 /* Project object */;
+}

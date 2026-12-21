@@ -1,0 +1,49 @@
+=== Ghidra Program Summary ===
+Name          : CompexSync
+Executable    : /Volumes/CompexSync/CompexSync.app/Contents/MacOS/CompexSync
+Format        : Mac OS X Mach-O
+Language ID   : x86:LE:64:default
+Compiler Spec : gcc
+Image Base    : 0x100000000
+Function Count: 693
+
+=== Memory Blocks / Sections ===
+  __TEXT                   0x100000000 - 0x100001fcb (size: 0x1fcc) [R-X]
+  __text                   0x100001fcc - 0x10001722d (size: 0x15262) [R-X]
+  __stubs                  0x10001722e - 0x1000174eb (size: 0x2be) [R-X]
+  __stub_helper            0x1000174ec - 0x10001798f (size: 0x4a4) [R-X]
+  __cstring                0x100017990 - 0x100019729 (size: 0x1d9a) [R--]
+  __objc_methname          0x10001972a - 0x10001d11b (size: 0x39f2) [R--]
+  __objc_classname         0x10001d11c - 0x10001d3df (size: 0x2c4) [R--]
+  __objc_methtype          0x10001d3e0 - 0x10001e60f (size: 0x1230) [R--]
+  __gcc_except_tab         0x10001e610 - 0x10001f64f (size: 0x1040) [R--]
+  __const                  0x10001f650 - 0x10001fc07 (size: 0x5b8) [R--]
+  __unwind_info            0x10001fc08 - 0x10002107f (size: 0x1478) [R--]
+  __eh_frame               0x100021080 - 0x100025fff (size: 0x4f80) [R--]
+  __program_vars           0x100026000 - 0x100026027 (size: 0x28) [RW-]
+  __nl_symbol_ptr          0x100026028 - 0x100026037 (size: 0x10) [RW-]
+  __got                    0x100026038 - 0x100026157 (size: 0x120) [RW-]
+  __la_symbol_ptr          0x100026158 - 0x1000264ff (size: 0x3a8) [RW-]
+  __const                  0x100026500 - 0x100026817 (size: 0x318) [R--]
+  __cfstring               0x100026818 - 0x1000281d7 (size: 0x19c0) [RW-]
+  __objc_classlist         0x1000281d8 - 0x100028297 (size: 0xc0) [RW-]
+  __objc_nlclslist         0x100028298 - 0x10002829f (size: 0x8) [RW-]
+  __objc_catlist           0x1000282a0 - 0x1000282c7 (size: 0x28) [RW-]
+  __objc_protolist         0x1000282c8 - 0x100028317 (size: 0x50) [RW-]
+  __objc_imageinfo         0x100028318 - 0x10002831f (size: 0x8) [RW-]
+  __objc_const             0x100028320 - 0x10002db9f (size: 0x5880) [RW-]
+  __objc_selrefs           0x10002dba0 - 0x10002e80f (size: 0xc70) [R--]
+  __objc_protorefs         0x10002e810 - 0x10002e81f (size: 0x10) [R--]
+  __objc_classrefs         0x10002e820 - 0x10002ea1f (size: 0x200) [R--]
+  __objc_superrefs         0x10002ea20 - 0x10002ea8f (size: 0x70) [R--]
+  __objc_ivar              0x10002ea90 - 0x10002ee77 (size: 0x3e8) [RW-]
+  __objc_data              0x10002ee78 - 0x10002f647 (size: 0x7d0) [R--]
+  __DATA                   0x10002f648 - 0x10002f64f (size: 0x8) [RW-]
+  __data                   0x10002f650 - 0x10002fe07 (size: 0x7b8) [RW-]
+  __common                 0x10002fe08 - 0x10002fe2f (size: 0x28) [RW-]
+  __bss                    0x10002fe30 - 0x10002ffff (size: 0x1d0) [RW-]
+  __bss                    0x100030000 - 0x1000300df (size: 0xe0) [RW-]
+  __DATA                   0x1000300e0 - 0x100030fff (size: 0xf20) [RW-]
+  __LINKEDIT               0x100031000 - 0x10003751f (size: 0x6520) [R--]
+  __LINKEDIT               0x100037520 - 0x100037fff (size: 0xae0) [R--]
+  EXTERNAL                 0x100038000 - 0x10003826f (size: 0x270) [RW-]

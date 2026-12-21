@@ -1,0 +1,14 @@
+# Xcode build artifacts
+DerivedData/
+build/
+*.o
+*.d
+*.pcm
+xcuserdata/
+*.xcscmblueprint
+
+# macOS
+.DS_Store
+
+# transient test copies
+/tmp/
