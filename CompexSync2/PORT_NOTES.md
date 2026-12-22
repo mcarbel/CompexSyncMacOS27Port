@@ -143,7 +143,33 @@ was down. The port adds `LocalPairingStore`:
    (1000 B) and the post-update reset/re-enumeration wait (≤60 s).
 6. Unplug the device mid-sync → "disconnected during communication" alert parity.
 
-## 8. Known risks / deviations
+## 8. Distribution DMG (other Macs)
+
+`../CompexSync20-arm64.dmg` (repo root) — drag-install image in the same layout as the
+original 1.5 DMG: `CompexSync.app` + `Applications` symlink + `.background`/volume icon
+reused from the original image. App inside is signed with an **Apple Development**
+certificate (team `Z293UYVK96`) — there is no Developer ID / notarization on this
+machine, so:
+
+1. Copy the DMG to the target Mac, open it, drag **CompexSync** onto **Applications**.
+2. First launch will be blocked by Gatekeeper (unnotarized). Either:
+   - System Settings → Privacy & Security → **"Open Anyway"**, or
+   - `xattr -dr com.apple.quarantine /Applications/CompexSync.app && open /Applications/CompexSync.app`
+3. No Rosetta needed — native arm64.
+4. If the target Mac already has 1.5 installed, remove it first (same bundle id).
+
+Rebuild the DMG after any change:
+```bash
+xcodebuild -project CompexSync.xcodeproj -scheme CompexSync -configuration Release -arch arm64 build
+codesign --force --deep -s <identity> <DerivedData>/…/Release/CompexSync.app
+rm -rf /tmp/dmgstage && mkdir -p /tmp/dmgstage/.background
+cp -R <DerivedData>/…/Release/CompexSync.app /tmp/dmgstage/CompexSync.app
+cp <original-dmg>/.background/backgroundImage.tiff /tmp/dmgstage/.background/
+cp <original-dmg>/.VolumeIcon.icns /tmp/dmgstage/ && ln -s /Applications /tmp/dmgstage/Applications
+hdiutil create -srcfolder /tmp/dmgstage -volname CompexSync -format UDZO -ov ../CompexSync20-arm64.dmg
+```
+
+## 9. Known risks / deviations
 
 - `checkCRC` disabled by default (1.5 parity) — enable after device validation.
 - `timerElapsed` is still a no-op (as in 1.5); polling interval from the cloud is
